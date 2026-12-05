@@ -6,7 +6,7 @@
 
 | Name | Description | Link |
 |------|-------------|------|
-| AIちゃん | AIを一切使わずに「AIキャラ」を作れるサービス | [ai-chan.app](https://ai-chan.app) |
+| AIちゃん | AIを一切使わずに「AIキャラ」を作れるサービス | [ai-chan-happyonigiri.vercel.app](https://ai-chan-happyonigiri.vercel.app/) |
 | PixelRefiner | AI生成ドット絵を素材・アイコン品質に変換 | [pixel-refiner.app](https://www.pixel-refiner.app/) |
 | ComfyUI-Meld | ComfyUI向け画像管理・検索・系譜追跡拡張 | [GitHub](https://github.com/HappyOnigiri/ComfyUI-Meld) |
 | Refix | CIエラー解消からマージまでPRプロセスを自動化 | [GitHub](https://github.com/HappyOnigiri/Refix) |
@@ -22,7 +22,7 @@ AIを一切使わずに「AIキャラ」を作れるサービス『AIちゃん�
 ✅ ブラウザだけで完結<br />
 ✅ 推しキャラもオリキャラも自由に設定<br />
 
-▶ https://ai-chan.app
+▶ https://ai-chan-happyonigiri.vercel.app/
 
 ![AIちゃん demo](./demos/ai-chan.gif)
 
